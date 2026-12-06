@@ -28,3 +28,4 @@ px-09-hello-all-day
 202611271656-table-for-two
 202611281546-what-do-you-recommend
 202611291549-not-spicy-please
+202611301940-take-a-photo
